@@ -1,0 +1,14 @@
+<div>
+  <button
+    *ngFor="let tab of tabs"
+    (click)="selectTab(tab)"
+    class="btn"
+    [class.btn-active]="tab.active"
+    [disabled]="tab.active">
+    {{ tab.title }}
+  </button>
+</div>
+
+<div class="view">
+  <ng-content></ng-content>
+</div>
